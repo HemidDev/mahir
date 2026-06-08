@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="az" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Safari Club - Bakıdan Afrikaya Premium Safari Turları</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        savanna: {
+                            50: '#fdfbf7',
+                            100: '#fcf6e8',
+                            500: '#d97706', /* Gold Amber */
+                            600: '#b45309',
+                            800: '#78350f',
+                            900: '#451a03',
+                        },
+                        jungle: {
+                            900: '#111810', /* Premium Dark with olive green tint */
+                            950: '#0a0d09',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0d09;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #d97706;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b45309;
+        }
+        .glassmorphism {
+            background: rgba(17, 24, 16, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-jungle-950 text-stone-100 font-sans overflow-x-hidden">
+
+    <!-- Naviqasiya Paneli -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-4 md:px-12">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center space-x-2 group">
+                <div class="bg-savanna-500 text-jungle-950 p-2.5 rounded-xl shadow-lg shadow-savanna-500/20 group-hover:scale-105 transition-transform duration-300">
+                    <i data-lucide="compass" class="w-6 h-6"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-wider font-serif text-white">BAKU<span class="text-savanna-500">SAFARI</span></span>
+            </a>
+
+            <!-- Desktop Menyu -->
+            <div class="hidden lg:flex items-center space-x-8">
+                <a href="#destinations" class="text-stone-300 hover:text-savanna-500 transition-colors duration-300 font-medium">İstiqamətlər</a>
+                <a href="#about" class="text-stone-300 hover:text-savanna-500 transition-colors duration-300 font-medium font-medium">Niyə Biz?</a>
+                <a href="#calculator" class="text-stone-300 hover:text-savanna-500 transition-colors duration-300 font-medium">Tur Planneri</a>
+                <a href="#gallery" class="text-stone-300 hover:text-savanna-500 transition-colors duration-300 font-medium">Qalereya</a>
+                <a href="#faqs" class="text-stone-300 hover:text-savanna-500 transition-colors duration-300 font-medium">Suallar</a>
+            </div>
+
+            <!-- Sağ tərəf CTA -->
+            <div class="hidden lg:flex items-center space-x-4">
+                <a href="tel:+994501234567" class="flex items-center text-stone-300 hover:text-savanna-500 transition-colors duration-300">
+                    <i data-lucide="phone-call" class="w-4 h-4 mr-2"></i>
+                    <span>*1926</span>
+                </a>
+                <a href="#calculator" class="bg-savanna-500 hover:bg-savanna-600 text-jungle-950 font-semibold px-6 py-2.5 rounded-xl transition-all duration-300 shadow-lg shadow-savanna-500/10 hover:shadow-savanna-500/20 hover:-translate-y-0.5">
+                    Turunu Planlaşdır
+                </a>
+            </div>
+
+            <!-- Mobil Menyu Düyməsi -->
+            <button id="mobile-menu-btn" class="lg:hidden text-white hover:text-savanna-500 p-2 focus:outline-none">
+                <i id="menu-icon" data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <!-- Mobil Menyu Siyahısı -->
+        <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full glassmorphism border-b border-stone-800/50 py-6 px-6 flex flex-col space-y-4 shadow-xl transition-all duration-300">
+            <a href="#destinations" class="text-stone-300 hover:text-savanna-500 py-2 border-b border-stone-800/30 transition-colors duration-300">İstiqamətlər</a>
+            <a href="#about" class="text-stone-300 hover:text-savanna-500 py-2 border-b border-stone-800/30 transition-colors duration-300">Niyə Biz?</a>
+            <a href="#calculator" class="text-stone-300 hover:text-savanna-500 py-2 border-b border-stone-800/30 transition-colors duration-300 font-bold text-savanna-500">Tur Planneri</a>
+            <a href="#gallery" class="text-stone-300 hover:text-savanna-500 py-2 border-b border-stone-800/30 transition-colors duration-300">Qalereya</a>
+            <a href="#faqs" class="text-stone-300 hover:text-savanna-500 py-2 transition-colors duration-300">Suallar</a>
+            <div class="pt-4 flex flex-col space-y-3">
+                <a href="tel:+994501234567" class="flex items-center justify-center text-stone-300 hover:text-savanna-500 py-2 bg-stone-900 rounded-xl">
+                    <i data-lucide="phone-call" class="w-4 h-4 mr-2"></i>
+                    <span>*1926 ilə Əlaqə</span>
+                </a>
+                <a href="#calculator" class="bg-savanna-500 text-jungle-950 font-semibold py-3 rounded-xl text-center shadow-lg">
+                    Sürətli Sifariş
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Bölməsi (Giriş) -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-12 overflow-hidden">
+        <!-- Arxa fon şəkli overlay ilə -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1920&q=80" 
+                 alt="[Safari səyahəti savannada qürub]" 
+                 class="w-full h-full object-cover scale-105 filter brightness-50"
+                 onerror="this.src='https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=1920&q=80'">
+            <div class="absolute inset-0 bg-gradient-to-t from-jungle-950 via-jungle-950/40 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-jungle-950/70 via-transparent to-jungle-950/30"></div>
+        </div>
+
+        <!-- Hero Məzmun -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left mt-8 lg:mt-0">
+                <div class="inline-flex items-center space-x-2 bg-savanna-500/10 border border-savanna-500/30 text-savanna-500 px-4 py-2 rounded-full text-xs md:text-sm font-semibold uppercase tracking-wider backdrop-blur-md">
+                    <span class="w-2 h-2 rounded-full bg-savanna-500 animate-ping"></span>
+                    <span>Bakıdan Birbaşa Və Tranzit Uçuşlarla</span>
+                </div>
+                <h1 class="text-4xl md:text-6xl xl:text-7xl font-bold font-serif text-white leading-tight">
+                    Afrikanın Qəlbinə <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-savanna-500 to-yellow-400">Vəhşi Səyahət</span>
+                </h1>
+                <p class="text-base md:text-lg text-stone-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Xəzərin sahilindən Serengeti düzənliklərinə uzanan sehrli yolçuluq. Lüks lojlar, peşəkar bələdçilər və Böyük Beşliklə göz-gözə gələcəyiniz ömürlük bir macəra.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start space-y-4 sm:space-y-0 sm:space-x-4 pt-4">
+                    <a href="#calculator" class="w-full sm:w-auto text-center bg-savanna-500 hover:bg-savanna-600 text-jungle-950 font-bold px-8 py-4 rounded-xl transition-all duration-300 shadow-xl shadow-savanna-500/20 hover:scale-105">
+                        Macəranı Planla
+                    </a>
+                    <a href="#destinations" class="w-full sm:w-auto text-center border border-stone-500/30 hover:border-savanna-500 bg-white/5 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 flex items-center justify-center space-x-2">
+                        <span>Turlarımızı Kəşf Et</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Sosial sübut / Statistika -->
+                <div class="grid grid-cols-3 gap-4 pt-10 border-t border-stone-800/50 max-w-md mx-auto lg:mx-0">
+                    <div>
+                        <p class="text-3xl font-bold text-white font-serif">1200+</p>
+                        <p class="text-xs text-stone-400 mt-1">Bakılı Səyahətçi</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-savanna-500 font-serif">99.2%</p>
+                        <p class="text-xs text-stone-400 mt-1">Məmnuniyyət</p>
+                    </div>
+                    <div>
+                        <p class="text-3xl font-bold text-white font-serif">10+</p>
+                        <p class="text-xs text-stone-400 mt-1">Milli Park</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sağ tərəf: İnteraktiv Animasiyalı Safari Kartı -->
+            <div class="lg:col-span-5 hidden lg:block relative">
+                <div class="relative mx-auto w-full max-w-md bg-stone-900/40 p-6 rounded-3xl border border-stone-800/80 backdrop-blur-md shadow-2xl">
+                    <div class="relative overflow-hidden rounded-2xl h-80 mb-6 group">
+                        <img id="hero-interactive-img" src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80" 
+                             alt="[Safari heyvanı aslan]" 
+                             class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                             onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80'">
+                        <div class="absolute bottom-4 left-4 bg-jungle-950/80 backdrop-blur-md text-white text-xs px-3 py-1.5 rounded-lg flex items-center space-x-1.5">
+                            <i data-lucide="map-pin" class="w-3 h-3 text-savanna-500"></i>
+                            <span id="hero-img-caption">Serengeti, Tanzaniya</span>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-savanna-500 font-bold uppercase tracking-widest">Həftənin Təklifi</span>
+                            <div class="flex items-center text-yellow-400 space-x-1">
+                                <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                                <span class="text-sm font-semibold text-white">4.9</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-bold font-serif text-white">Böyük Miqrasiya Safarisi</h3>
+                        <p class="text-sm text-stone-400 leading-relaxed">
+                            Bakıdan uçuşlar, 5 ulduzlu lojlar və hər gün limitsiz savanna gəzintiləri daxil premium paket.
+                        </p>
+                        <div class="flex justify-between items-center pt-2">
+                            <div>
+                                <span class="text-xs text-stone-400 block">Qiymət (Hər nəfər üçün)</span>
+                                <span class="text-xl font-bold text-white">$1,850<span class="text-xs text-stone-400 font-normal"> /dan</span></span>
+                            </div>
+                            <button onclick="quickSelectDestination('tanzania')" class="bg-stone-800 hover:bg-savanna-500 hover:text-jungle-950 text-stone-200 p-3 rounded-xl transition-all duration-300">
+                                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Niyə Biz? Bölməsi (Xüsusi Bakı Üstünlükləri) -->
+    <section id="about" class="py-24 bg-jungle-900/60 border-y border-stone-900 relative">
+        <div class="max-w-7xl mx-auto px-4 md:px-12">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Bizim Üstünlüklərimiz</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">Niyə Bakının Ən Yaxşı Safari Təşkilatçısıyıq?</h2>
+                <p class="text-stone-400">
+                    Biz sadəcə bilet satmırıq, biz sizə ömrünüz boyu xatırlayacağınız unikal və təhlükəsiz Afrika macərası hazırlayırıq.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Üstünlük 1 -->
+                <div class="bg-stone-900/40 border border-stone-800/80 p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:border-savanna-500/30 group">
+                    <div class="bg-savanna-500/10 text-savanna-500 p-4 rounded-xl w-14 h-14 flex items-center justify-center mb-6 group-hover:bg-savanna-500 group-hover:text-jungle-950 transition-all duration-300">
+                        <i data-lucide="plane-takeoff" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-white mb-3">Rahat Uçuş Planı</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        Heydər Əliyev adına Hava Limanından ən optimal və qısa vaxtda birləşən tranzit uçuşlar təmin edirik.
+                    </p>
+                </div>
+
+                <!-- Üstünlük 2 -->
+                <div class="bg-stone-900/40 border border-stone-800/80 p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:border-savanna-500/30 group">
+                    <div class="bg-savanna-500/10 text-savanna-500 p-4 rounded-xl w-14 h-14 flex items-center justify-center mb-6 group-hover:bg-savanna-500 group-hover:text-jungle-950 transition-all duration-300">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-white mb-3">Tam Təhlükəsizlik</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        Səyahət sığortası, təcrübəli yerli bələdçilər və qorunan milli park daxili 4x4 xüsusi safari nəqliyyatı.
+                    </p>
+                </div>
+
+                <!-- Üstünlük 3 -->
+                <div class="bg-stone-900/40 border border-stone-800/80 p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:border-savanna-500/30 group">
+                    <div class="bg-savanna-500/10 text-savanna-500 p-4 rounded-xl w-14 h-14 flex items-center justify-center mb-6 group-hover:bg-savanna-500 group-hover:text-jungle-950 transition-all duration-300">
+                        <i data-lucide="home" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-white mb-3">Premium Lojlar</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        Vəhşi təbiətin ortasında, lakin 5 ulduzlu otel rahatlığında yerləşən ecazkar safari lojlarında qalma imkanı.
+                    </p>
+                </div>
+
+                <!-- Üstünlük 4 -->
+                <div class="bg-stone-900/40 border border-stone-800/80 p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2 hover:border-savanna-500/30 group">
+                    <div class="bg-savanna-500/10 text-savanna-500 p-4 rounded-xl w-14 h-14 flex items-center justify-center mb-6 group-hover:bg-savanna-500 group-hover:text-jungle-950 transition-all duration-300">
+                        <i data-lucide="users" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold font-serif text-white mb-3">Azərbaycanlı Bələdçi</h3>
+                    <p class="text-sm text-stone-400 leading-relaxed">
+                        İstəyə uyğun olaraq dil baryerini aradan qaldırmaq üçün Bakıdan qrupa rəhbərlik edən peşəkar bələdçilərimiz.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Populyar Safari İstiqamətləri -->
+    <section id="destinations" class="py-24 max-w-7xl mx-auto px-4 md:px-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4 md:space-y-0">
+            <div class="space-y-4 max-w-2xl">
+                <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Macəra Ölkələri</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">Ən Populyar Safari Marşrutlarımız</h2>
+                <p class="text-stone-400">Afrika fərqli təbiət möcüzələri təqdim edir. Öz xəyalındakı vəhşi təbiət dünyasını indi seç.</p>
+            </div>
+            <a href="#calculator" class="text-savanna-500 hover:text-white font-semibold flex items-center space-x-2 transition-colors duration-300 group">
+                <span>Özünə xas tur yarat</span>
+                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Kart 1: Keniya -->
+            <div class="bg-stone-900/30 rounded-3xl overflow-hidden border border-stone-800 hover:border-savanna-500/30 transition-all duration-500 group flex flex-col h-full">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?auto=format&fit=crop&w=600&q=80" 
+                         alt="[Safari Keniyada zürafə]" 
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                         onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 left-4 bg-jungle-950/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center">
+                        <i data-lucide="compass" class="w-3.5 h-3.5 text-savanna-500 mr-1.5"></i> Keniya
+                    </span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold font-serif text-white mb-2">Maasai Mara Macərası</h3>
+                    <p class="text-sm text-stone-400 flex-grow mb-4">
+                        Dünyanın ən məşhur qoruğunda yerli Maasai qəbiləsi ilə tanışlıq və aslanların, bəbirlərin heyranedici ov anlarını yaxından izləmək şansı.
+                    </p>
+                    <div class="border-t border-stone-800/80 pt-4 flex justify-between items-center mt-auto">
+                        <div>
+                            <span class="text-xs text-stone-500 block">Müddət & Qiymət</span>
+                            <span class="text-stone-300 font-semibold">6 Gün / <span class="text-savanna-500 text-lg font-bold">$1,690</span></span>
+                        </div>
+                        <button onclick="quickSelectDestination('kenya')" class="bg-savanna-500 text-jungle-950 font-bold px-4 py-2 rounded-xl text-xs hover:bg-savanna-600 transition-colors">
+                            Hesabla
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kart 2: Tanzaniya -->
+            <div class="bg-stone-900/30 rounded-3xl overflow-hidden border border-stone-800 hover:border-savanna-500/30 transition-all duration-500 group flex flex-col h-full">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" 
+                         alt="[Tanzaniya Serengeti safarisi]" 
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                         onerror="this.src='https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=600&q=80'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 left-4 bg-jungle-950/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center">
+                        <i data-lucide="compass" class="w-3.5 h-3.5 text-savanna-500 mr-1.5"></i> Tanzaniya
+                    </span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold font-serif text-white mb-2">Serengeti & Ngorongoro</h3>
+                    <p class="text-sm text-stone-400 flex-grow mb-4">
+                        UNESCO-nun Dünya İrsi olan Ngorongoro kraterində unikal ekosistemi kəşf edin. Böyük köçün və zolaqlı zebraların heyrətamiz mənzərəsini izləyin.
+                    </p>
+                    <div class="border-t border-stone-800/80 pt-4 flex justify-between items-center mt-auto">
+                        <div>
+                            <span class="text-xs text-stone-500 block">Müddət & Qiymət</span>
+                            <span class="text-stone-300 font-semibold">7 Gün / <span class="text-savanna-500 text-lg font-bold">$1,850</span></span>
+                        </div>
+                        <button onclick="quickSelectDestination('tanzania')" class="bg-savanna-500 text-jungle-950 font-bold px-4 py-2 rounded-xl text-xs hover:bg-savanna-600 transition-colors">
+                            Hesabla
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kart 3: CAR -->
+            <div class="bg-stone-900/30 rounded-3xl overflow-hidden border border-stone-800 hover:border-savanna-500/30 transition-all duration-500 group flex flex-col h-full">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&q=80" 
+                         alt="[Cənubi Afrika Kruger fillər]" 
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                         onerror="this.src='https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80'">
+                    <div class="absolute inset-0 bg-gradient-to-t from-stone-950 via-transparent to-transparent"></div>
+                    <span class="absolute top-4 left-4 bg-jungle-950/80 backdrop-blur-md text-white text-xs font-bold px-3 py-1.5 rounded-lg flex items-center">
+                        <i data-lucide="compass" class="w-3.5 h-3.5 text-savanna-500 mr-1.5"></i> Cənubi Afrika
+                    </span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <h3 class="text-2xl font-bold font-serif text-white mb-2">Kruger Parkı & Keyptaun</h3>
+                    <p class="text-sm text-stone-400 flex-grow mb-4">
+                        Həm dünyaca məşhur Kruger Parkında vəhşi heyvanları izləyin, həm də lüks və modernliyin qovuşduğu möhtəşəm Keyptaun şəhərini kəşf edin.
+                    </p>
+                    <div class="border-t border-stone-800/80 pt-4 flex justify-between items-center mt-auto">
+                        <div>
+                            <span class="text-xs text-stone-500 block">Müddət & Qiymət</span>
+                            <span class="text-stone-300 font-semibold">9 Gün / <span class="text-savanna-500 text-lg font-bold">$2,190</span></span>
+                        </div>
+                        <button onclick="quickSelectDestination('southafrica')" class="bg-savanna-500 text-jungle-950 font-bold px-4 py-2 rounded-xl text-xs hover:bg-savanna-600 transition-colors">
+                            Hesabla
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İnteraktiv Tur Planlayıcı və Qiymət Kalkulyatoru (JS-powered) -->
+    <section id="calculator" class="py-24 bg-gradient-to-b from-jungle-900 to-jungle-950 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+            <!-- Dekorativ arxa fon SVG xəritə və ya naxışları -->
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+                <defs>
+                    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid)" />
+            </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-12 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Xəyallarını Qur</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">İnteraktiv Safari Kalkulyatoru</h2>
+                <p class="text-stone-400">
+                    Səyahət detallarını seçərək dərhal qiymət təxminini öyrən və Bakıdan yerini bir kliklə təsdiqlə.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <!-- Sol tərəf: Seçim elementləri -->
+                <div class="lg:col-span-7 bg-stone-900/40 border border-stone-800/80 p-8 rounded-3xl backdrop-blur-md space-y-8">
+                    <!-- Addım 1: İstiqamət seçimi -->
+                    <div>
+                        <label class="block text-sm font-bold text-stone-300 uppercase tracking-wider mb-4">1. Getmək İstədiyiniz Ölkə</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="destination" value="kenya" class="sr-only peer" checked onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">Keniya</span>
+                                <span class="text-white font-bold font-serif text-base mt-1">Maasai Mara</span>
+                                <span class="text-savanna-500 font-bold text-sm mt-3">$1690-dan</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="destination" value="tanzania" class="sr-only peer" onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">Tanzaniya</span>
+                                <span class="text-white font-bold font-serif text-base mt-1">Serengeti</span>
+                                <span class="text-savanna-500 font-bold text-sm mt-3">$1850-dən</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="destination" value="southafrica" class="sr-only peer" onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">C. Afrika</span>
+                                <span class="text-white font-bold font-serif text-base mt-1">Kruger Park</span>
+                                <span class="text-savanna-500 font-bold text-sm mt-3">$2190-dan</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Addım 2: Gün Sayı -->
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <label class="block text-sm font-bold text-stone-300 uppercase tracking-wider">2. Turun Müddəti (Gün)</label>
+                            <span id="days-val" class="text-savanna-500 font-bold text-lg bg-savanna-500/10 px-3 py-1 rounded-lg">7 Gün</span>
+                        </div>
+                        <input id="days-range" type="range" min="5" max="14" value="7" class="w-full h-2 bg-stone-800 rounded-lg appearance-none cursor-pointer accent-savanna-500" oninput="updateDaysAndCalculate()">
+                        <div class="flex justify-between text-xs text-stone-500 mt-2">
+                            <span>5 Gün (Sürətli Safari)</span>
+                            <span>14 Gün (Dərin Macəra)</span>
+                        </div>
+                    </div>
+
+                    <!-- Addım 3: Otel və Yaşayış Tərzi -->
+                    <div>
+                        <label class="block text-sm font-bold text-stone-300 uppercase tracking-wider mb-4">3. Qalacaq Otel Tipi (Loj / Lodging)</label>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="lodge" value="camp" class="sr-only peer" checked onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">Təbiət</span>
+                                <span class="text-white font-bold text-sm mt-1">Rahat Tented Camp</span>
+                                <span class="text-stone-500 text-xs mt-2">Baza Qiymətlə</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="lodge" value="lodge" class="sr-only peer" onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">Premium</span>
+                                <span class="text-white font-bold text-sm mt-1">Comfort Lodge 5★</span>
+                                <span class="text-savanna-500 text-xs font-bold mt-2">+$350 (Nəfər başı)</span>
+                            </label>
+
+                            <label class="relative flex flex-col p-4 bg-jungle-950/50 border-2 border-stone-800 rounded-2xl cursor-pointer hover:border-savanna-500/50 transition-all duration-300">
+                                <input type="radio" name="lodge" value="villa" class="sr-only peer" onchange="calculatePrice()">
+                                <div class="peer-checked:border-savanna-500 absolute inset-0 border-2 border-transparent rounded-2xl pointer-events-none transition-colors"></div>
+                                <span class="text-stone-400 text-xs font-semibold uppercase tracking-wider">Super Lüks</span>
+                                <span class="text-white font-bold text-sm mt-1">Ultra Luxury Villa</span>
+                                <span class="text-savanna-500 text-xs font-bold mt-2">+$800 (Nəfər başı)</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Addım 4: Səyahətçilər -->
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <label class="block text-sm font-bold text-stone-300 uppercase tracking-wider">4. Səyahətçi Sayı</label>
+                            <span id="travelers-val" class="text-savanna-500 font-bold text-lg bg-savanna-500/10 px-3 py-1 rounded-lg">2 Nəfər</span>
+                        </div>
+                        <input id="travelers-range" type="range" min="1" max="8" value="2" class="w-full h-2 bg-stone-800 rounded-lg appearance-none cursor-pointer accent-savanna-500" oninput="updateTravelersAndCalculate()">
+                        <div class="flex justify-between text-xs text-stone-500 mt-2">
+                            <span>Tək Səyahət</span>
+                            <span>Qrup Səyahəti (Maks. 8 nəfər)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sağ tərəf: Hesabat və Sürətli Sifariş Formu -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-stone-900 border-2 border-savanna-500/30 p-8 rounded-3xl shadow-xl space-y-6 relative overflow-hidden">
+                        <!-- Dekorativ künc ləkəsi -->
+                        <div class="absolute -top-10 -right-10 w-24 h-24 bg-savanna-500/10 rounded-full blur-2xl"></div>
+
+                        <h3 class="text-2xl font-bold font-serif text-white flex items-center">
+                            <i data-lucide="calculator" class="text-savanna-500 mr-2"></i> Hesablanan Qiymət
+                        </h3>
+
+                        <!-- Böyük Qiymət Sahəsi -->
+                        <div class="bg-jungle-950/80 p-6 rounded-2xl text-center border border-stone-800/80">
+                            <span class="text-stone-400 text-xs block mb-1 uppercase tracking-widest">Təxmini Paket Qiyməti</span>
+                            <span id="final-price" class="text-4xl md:text-5xl font-extrabold text-white font-serif">$3,700</span>
+                            <p class="text-xs text-stone-500 mt-2">Bütün vergilər və Bakıdan olan əlaqəli xərclər təxmini hesablanıb.</p>
+                        </div>
+
+                        <!-- Daxil olan imtiyazlar siyahısı -->
+                        <div class="space-y-3 pt-2">
+                            <h4 class="text-xs font-bold text-stone-400 uppercase tracking-wider">Paketə Nələr Daxildir?</h4>
+                            <ul class="space-y-2.5 text-sm text-stone-300">
+                                <li class="flex items-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-emerald-500 mr-2 shrink-0"></i>
+                                    <span>Bakıdan gediş-dönüş təyyarə biletləri</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-emerald-500 mr-2 shrink-0"></i>
+                                    <span id="calc-accommodation-summary">Rahat Loj / Kampda qalma</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-emerald-500 mr-2 shrink-0"></i>
+                                    <span>Gündəlik 3 dəfə qidalanma (Full Board)</span>
+                                </li>
+                                <li class="flex items-center">
+                                    <i data-lucide="check" class="w-4 h-4 text-emerald-500 mr-2 shrink-0"></i>
+                                    <span>4x4 ciplərlə peşəkar bələdçi müşayiəti</span>
+                                </li>
+                                <li class="flex items-center text-stone-500">
+                                    <i data-lucide="info" class="w-4 h-4 text-savanna-500 mr-2 shrink-0"></i>
+                                    <span>Ölkə vizası hava limanında əldə edilir</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Sürətli Əlaqə Formu -->
+                        <form id="safari-booking-form" onsubmit="handleFormSubmit(event)" class="space-y-4 pt-4 border-t border-stone-800">
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-400 mb-1">Adınız və Soyadınız</label>
+                                <input type="text" required placeholder="Nümunə: Nicat Əliyev" class="w-full bg-jungle-950 border border-stone-800 hover:border-stone-700 focus:border-savanna-500 focus:ring-1 focus:ring-savanna-500 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-600 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-400 mb-1">Əlaqə Nömrəniz</label>
+                                <input type="tel" required placeholder="Nümunə: +994 (50) 123-4567" class="w-full bg-jungle-950 border border-stone-800 hover:border-stone-700 focus:border-savanna-500 focus:ring-1 focus:ring-savanna-500 rounded-xl px-4 py-3 text-sm text-white placeholder-stone-600 outline-none transition-all">
+                            </div>
+                            <button type="submit" class="w-full bg-savanna-500 hover:bg-savanna-600 text-jungle-950 font-bold py-4 rounded-xl shadow-xl shadow-savanna-500/10 hover:shadow-savanna-500/20 transition-all duration-300 hover:scale-[1.02]">
+                                Sifarişi Bakı Ofisinə Göndər
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İnteraktiv Filtrlənə bilən Qalereya -->
+    <section id="gallery" class="py-24 max-w-7xl mx-auto px-4 md:px-12">
+        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Vizual Macəra</span>
+            <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">Səyahətçilərimizin Obyektivindən</h2>
+            <p class="text-stone-400">
+                Bakılı səyahətçilərimizin turlar zamanı çəkdiyi real fotoları kəşf edin. Afrika sizə çox yaxındır.
+            </p>
+
+            <!-- Filtr Düymələri (JS) -->
+            <div class="flex flex-wrap justify-center gap-3 pt-6">
+                <button onclick="filterGallery('all')" class="gallery-btn active bg-savanna-500 text-jungle-950 font-semibold px-5 py-2 rounded-full text-sm transition-all duration-300">Hamısı</button>
+                <button onclick="filterGallery('animals')" class="gallery-btn bg-stone-900 text-stone-300 hover:text-white hover:bg-stone-800 font-semibold px-5 py-2 rounded-full text-sm transition-all duration-300">Heyvanlar</button>
+                <button onclick="filterGallery('landscapes')" class="gallery-btn bg-stone-900 text-stone-300 hover:text-white hover:bg-stone-800 font-semibold px-5 py-2 rounded-full text-sm transition-all duration-300">Təbiət & Mənzərələr</button>
+                <button onclick="filterGallery('lodges')" class="gallery-btn bg-stone-900 text-stone-300 hover:text-white hover:bg-stone-800 font-semibold px-5 py-2 rounded-full text-sm transition-all duration-300">Lojlar & Həyat</button>
+            </div>
+        </div>
+
+        <!-- Şəkillər Şəbəkəsi (Grid) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+            <!-- Şəkil 1 (Heyvanlar) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Vəhşi aslan portreti]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Heyvanlar</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Cəsur Aslan, Maasai Mara</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şəkil 2 (Təbiət) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="landscapes">
+                <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Afrika savannasında ağac və qürub]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Təbiət</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Nəhəng Akasiya və Qürub, Serengeti</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şəkil 3 (Lojlar) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="lodges">
+                <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Afrika lüks loj hovuz kənarı]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Lojlar & Həyat</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Lüks Safari Lodge, CAR</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şəkil 4 (Heyvanlar) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Savannada vəhşi fillər sürüsü]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Heyvanlar</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Afrikanın Böyük Filləri, Amboseli</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şəkil 5 (Lojlar) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="lodges">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Afrika təbiətində lüks çadır otaq]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Lojlar & Həyat</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Təbiətlə İç-İçə Tented Camp</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şəkil 6 (Təbiət) -->
+            <div class="gallery-item group relative overflow-hidden rounded-3xl h-80 shadow-lg border border-stone-800" data-category="landscapes">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80" 
+                     alt="[Afrika dərəsi və təbiəti]" 
+                     class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                     onerror="this.src='https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80'">
+                <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                    <div>
+                        <span class="text-savanna-500 text-xs font-bold uppercase tracking-wider">Təbiət</span>
+                        <h4 class="text-white font-bold font-serif text-lg mt-1">Böyük Rift Dərəsi mənzərəsi</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Səyahətçilərin Rəyləri (Slayder-bənzər tək rəy və ya rəylər bölməsi) -->
+    <section class="py-24 bg-jungle-900 border-t border-stone-900/60 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-4 space-y-4">
+                <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Müştəri Sözləri</span>
+                <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">Səyahətçilər Nə Deyirlər?</h2>
+                <p class="text-stone-400">
+                    Bakıdan birlikdə getdiyimiz qrupların və ailələrin unudulmaz təəssüratları.
+                </p>
+                <div class="flex items-center space-x-3 pt-4">
+                    <button onclick="prevTestimonial()" class="bg-stone-900 hover:bg-savanna-500 hover:text-jungle-950 text-white p-3.5 rounded-xl transition-all">
+                        <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                    </button>
+                    <button onclick="nextTestimonial()" class="bg-stone-900 hover:bg-savanna-500 hover:text-jungle-950 text-white p-3.5 rounded-xl transition-all">
+                        <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- İnteraktiv Rəy Slayder Kartları -->
+            <div class="lg:col-span-8 relative">
+                <div class="relative min-h-[300px] flex items-center">
+                    <!-- Rəy 1 -->
+                    <div id="testimonial-1" class="testimonial-card bg-stone-900/50 border border-stone-800 p-8 md:p-10 rounded-3xl space-y-6 transition-all duration-500 absolute inset-0 opacity-100 scale-100 z-10 flex flex-col justify-between">
+                        <div class="flex items-center text-yellow-500 space-x-1">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                        <p class="text-lg md:text-xl text-stone-200 italic font-serif leading-relaxed">
+                            "Keniya Maasai Mara turuna qatıldıq. İlk dəfə aslan ailəsini cəmi 3 metr məsafədən görmək sözlərlə təsvir edilə bilməz! Bakıdan uçuşlar, vizanın təşkili və milli parkda qalacağımız loj tamamilə mükəmməl idi."
+                        </p>
+                        <div class="flex items-center space-x-4 border-t border-stone-800/85 pt-6">
+                            <div class="bg-savanna-500/20 text-savanna-500 w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg">EƏ</div>
+                            <div>
+                                <h4 class="text-white font-bold text-base">Elnur Əliyev</h4>
+                                <p class="text-xs text-stone-400">İş adamı, Bakı (Keniyada Safari səyahətçisi)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rəy 2 (Gizli başlanğıcda) -->
+                    <div id="testimonial-2" class="testimonial-card bg-stone-900/50 border border-stone-800 p-8 md:p-10 rounded-3xl space-y-6 transition-all duration-500 absolute inset-0 opacity-0 scale-95 z-0 flex flex-col justify-between pointer-events-none">
+                        <div class="flex items-center text-yellow-500 space-x-1">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                        <p class="text-lg md:text-xl text-stone-200 italic font-serif leading-relaxed">
+                            "Tanzaniya Serengeti turunu həyat yoldaşımla seçdik. Komfort lojda qaldıq, axşam tonqal ətrafında vəhşi təbiətin səslərini dinləmək inanılmaz idi. Bizimlə maraqlanan Bakı ofisinin əməkdaşlarına xüsusi təşəkkürlər!"
+                        </p>
+                        <div class="flex items-center space-x-4 border-t border-stone-800/85 pt-6">
+                            <div class="bg-savanna-500/20 text-savanna-500 w-12 h-12 rounded-full flex items-center justify-center font-bold text-lg">LM</div>
+                            <div>
+                                <h4 class="text-white font-bold text-base">Leyla Məmmədova</h4>
+                                <p class="text-xs text-stone-400">Dizayner, Bakı (Tanzaniyada Safari səyahətçisi)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tez-Tez Verilən Suallar (FAQ - JS Accordion) -->
+    <section id="faqs" class="py-24 max-w-4xl mx-auto px-4 md:px-12">
+        <div class="text-center mb-16 space-y-4">
+            <span class="text-savanna-500 font-bold uppercase tracking-widest text-sm">Suallarınız Var?</span>
+            <h2 class="text-3xl md:text-5xl font-bold font-serif text-white">Tez-Tez Soruşulan Suallar</h2>
+            <p class="text-stone-400">Bakıdan yola çıxmazdan əvvəl bilməli olduğunuz əsas detallar.</p>
+        </div>
+
+        <div class="space-y-4">
+            <!-- Sual 1 -->
+            <div class="bg-stone-900/30 border border-stone-800/80 rounded-2xl overflow-hidden">
+                <button onclick="toggleAccordion(1)" class="w-full flex justify-between items-center p-6 text-left hover:bg-stone-900/50 transition-colors">
+                    <span class="font-bold text-white text-base md:text-lg">Bakı sakinləri üçün Afrikaya vizalar necə alınır?</span>
+                    <i id="faq-icon-1" data-lucide="chevron-down" class="w-5 h-5 text-savanna-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-content-1" class="hidden px-6 pb-6 text-sm md:text-base text-stone-400 leading-relaxed border-t border-stone-800/30 pt-4">
+                    Keniya, Tanzaniya və Cənubi Afrikaya viza almaq olduqca asandır. Keniya və Tanzaniyaya elektron viza (e-Visa) və ya sərhəddə viza almaq mümkündür. Komandamız sizin üçün bütün viza sənədləşməsini tam şəkildə həyata keçirir.
+                </div>
+            </div>
+
+            <!-- Sual 2 -->
+            <div class="bg-stone-900/30 border border-stone-800/80 rounded-2xl overflow-hidden">
+                <button onclick="toggleAccordion(2)" class="w-full flex justify-between items-center p-6 text-left hover:bg-stone-900/50 transition-colors">
+                    <span class="font-bold text-white text-base md:text-lg">Səyahətdən əvvəl hansı peyvəndlər mütləqdir?</span>
+                    <i id="faq-icon-2" data-lucide="chevron-down" class="w-5 h-5 text-savanna-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-content-2" class="hidden px-6 pb-6 text-sm md:text-base text-stone-400 leading-relaxed border-t border-stone-800/30 pt-4">
+                    Bəzi Afrika ölkələrinə daxil olarkən "Sarı Qızdırma" (Yellow Fever) peyvəndi tələb olunur. Bakıda bu peyvəndi asanlıqla sertifikatlı tibb müəssisələrində vurdurmaq olar. Biz sizi yola düşməzdən 1 ay əvvəl bütün tibbi tövsiyələrlə təmin edəcəyik.
+                </div>
+            </div>
+
+            <!-- Sual 3 -->
+            <div class="bg-stone-900/30 border border-stone-800/80 rounded-2xl overflow-hidden">
+                <button onclick="toggleAccordion(3)" class="w-full flex justify-between items-center p-6 text-left hover:bg-stone-900/50 transition-colors">
+                    <span class="font-bold text-white text-base md:text-lg">Safari turları uşaqlar üçün təhlükəsizdirmi?</span>
+                    <i id="faq-icon-3" data-lucide="chevron-down" class="w-5 h-5 text-savanna-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-content-3" class="hidden px-6 pb-6 text-sm md:text-base text-stone-400 leading-relaxed border-t border-stone-800/30 pt-4">
+                    Bəli, 6 yaşından böyük uşaqlar üçün turlarımız tamamilə uyğundur. Xüsusi qapalı və pəncərəli 4x4 avtomobillərimiz və lüks qorunan lojlarımız uşaqların tam təhlükəsiz və maraqlı şəkildə təbiəti öyrənməsinə şərait yaradır.
+                </div>
+            </div>
+
+            <!-- Sual 4 -->
+            <div class="bg-stone-900/30 border border-stone-800/80 rounded-2xl overflow-hidden">
+                <button onclick="toggleAccordion(4)" class="w-full flex justify-between items-center p-6 text-left hover:bg-stone-900/50 transition-colors">
+                    <span class="font-bold text-white text-base md:text-lg">Fərdi və ya bal ayı turları hazırlayırsınız?</span>
+                    <i id="faq-icon-4" data-lucide="chevron-down" class="w-5 h-5 text-savanna-500 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-content-4" class="hidden px-6 pb-6 text-sm md:text-base text-stone-400 leading-relaxed border-t border-stone-800/30 pt-4">
+                    Əlbəttə! Biz yeni evlənən cütlüklər və ya xüsusi qruplar üçün şəxsi proqramlar, lüks çadırlarda şam yeməkləri və hava şarı ilə uçuşlar daxil tam özəl turlar dizayn edirik. Yuxarıdakı İnteraktiv Kalkulyator vasitəsilə müraciət edə bilərsiniz.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gözəl və Animasiyalı Uğurlu Rezerv Modalı (Heç bir Alert yoxdur!) -->
+    <div id="success-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <!-- Arxa tünd fon overlay -->
+        <div class="absolute inset-0 bg-jungle-950/80 backdrop-blur-md"></div>
+        
+        <!-- Modal Məzmunu -->
+        <div class="relative bg-stone-900 border-2 border-savanna-500 p-8 rounded-3xl max-w-md w-full text-center space-y-6 shadow-2xl transform scale-95 transition-transform duration-300 z-10">
+            <div class="mx-auto w-16 h-16 bg-savanna-500/10 text-savanna-500 rounded-full flex items-center justify-center">
+                <i data-lucide="check-circle" class="w-10 h-10"></i>
+            </div>
+            <h3 class="text-2xl font-bold font-serif text-white">Sifarişiniz Alındı!</h3>
+            <p class="text-sm text-stone-300 leading-relaxed">
+                Təbrik edirik! Safari planınız uğurla Bakı ofisimizə göndərildi. Tezliklə (2 saat ərzində) menecerimiz sizinlə əlaqə saxlayıb detalları müzakirə edəcək.
+            </p>
+            <div class="bg-jungle-950/50 p-4 rounded-xl text-xs text-left border border-stone-800/80 space-y-2">
+                <p class="text-stone-400 font-bold uppercase tracking-wider">Müraciət xülasəsi:</p>
+                <p class="text-white">İstiqamət: <span id="modal-summary-destination" class="font-bold text-savanna-500">N/A</span></p>
+                <p class="text-white">Müddət: <span id="modal-summary-days" class="font-bold text-savanna-500">N/A</span></p>
+                <p class="text-white">Səyahətçi: <span id="modal-summary-travelers" class="font-bold text-savanna-500">N/A</span></p>
+                <p class="text-white">Təxmini Qiymət: <span id="modal-summary-price" class="font-bold text-savanna-500">N/A</span></p>
+            </div>
+            <button onclick="closeSuccessModal()" class="w-full bg-savanna-500 hover:bg-savanna-600 text-jungle-950 font-bold py-3 rounded-xl transition-all">
+                Əla, Gözləyirəm!
+            </button>
+        </div>
+    </div>
+
+    <!-- Footer (Aşağı Bölmə) -->
+    <footer class="bg-jungle-950 border-t border-stone-900 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 md:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-16">
+            <!-- Brend Sütunu -->
+            <div class="space-y-6">
+                <a href="#" class="flex items-center space-x-2">
+                    <div class="bg-savanna-500 text-jungle-950 p-2 rounded-lg">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </div>
+                    <span class="text-xl font-bold tracking-wider font-serif text-white">BAKU<span class="text-savanna-500">SAFARI</span></span>
+                </a>
+                <p class="text-sm text-stone-400 leading-relaxed">
+                    Bakıdan birbaşa və ən rahat marşrutlarla peşəkar, etibarlı və lüks Afrika turlarının yeganə ünvanı.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="#" class="w-10 h-10 rounded-xl bg-stone-900 hover:bg-savanna-500 hover:text-jungle-950 flex items-center justify-center text-stone-400 transition-all">
+                        <i data-lucide="instagram" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-stone-900 hover:bg-savanna-500 hover:text-jungle-950 flex items-center justify-center text-stone-400 transition-all">
+                        <i data-lucide="facebook" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-xl bg-stone-900 hover:bg-savanna-500 hover:text-jungle-950 flex items-center justify-center text-stone-400 transition-all">
+                        <i data-lucide="twitter" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Sürətli Keçidlər -->
+            <div class="space-y-6">
+                <h4 class="text-white font-bold font-serif text-lg">Keçidlər</h4>
+                <ul class="space-y-3.5 text-sm">
+                    <li><a href="#destinations" class="text-stone-400 hover:text-savanna-500 transition-colors">Populyar Turlar</a></li>
+                    <li><a href="#about" class="text-stone-400 hover:text-savanna-500 transition-colors">Bizim Üstünlüklər</a></li>
+                    <li><a href="#calculator" class="text-stone-400 hover:text-savanna-500 transition-colors font-semibold text-savanna-500">İnteraktiv Hesablayıcı</a></li>
+                    <li><a href="#gallery" class="text-stone-400 hover:text-savanna-500 transition-colors">Qalereyamız</a></li>
+                    <li><a href="#faqs" class="text-stone-400 hover:text-savanna-500 transition-colors">Suallar və Cavablar</a></li>
+                </ul>
+            </div>
+
+            <!-- Əlaqə & Bakı Ofisi -->
+            <div class="space-y-6 col-span-1 md:col-span-2">
+                <h4 class="text-white font-bold font-serif text-lg">Bakı Ofisi & Əlaqə</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm text-stone-400">
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-savanna-500 mr-2 shrink-0"></i>
+                            <span>Nizami küçəsi 142, AZ1000 Bakı, Azərbaycan</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-lucide="phone" class="w-5 h-5 text-savanna-500 mr-2 shrink-0"></i>
+                            <span>+994 (12) 493-1926</span>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i data-lucide="mail" class="w-5 h-5 text-savanna-500 mr-2 shrink-0"></i>
+                            <span>info@bakusafari.az</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i data-lucide="clock" class="w-5 h-5 text-savanna-500 mr-2 shrink-0"></i>
+                            <span>Hər gün: 10:00 - 19:00</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Mini bülleten qeydiyyatı -->
+                <div class="pt-4">
+                    <p class="text-xs text-stone-400 mb-2">Eksklüziv Afrika endirimlərindən ilk sən xəbərdar ol:</p>
+                    <div class="flex max-w-md bg-stone-900 border border-stone-800 rounded-xl overflow-hidden p-1">
+                        <input type="email" placeholder="E-poçt ünvanınız" class="bg-transparent text-sm text-white px-3 py-2 w-full outline-none placeholder-stone-600">
+                        <button onclick="alertSubscriber()" class="bg-savanna-500 hover:bg-savanna-600 text-jungle-950 font-bold px-4 py-2 rounded-lg text-xs transition-colors">Qoşul</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 md:px-12 pt-8 border-t border-stone-900/80 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 space-y-4 sm:space-y-0">
+            <p>© 2026 Baku Safari Club. Bütün hüquqlar qorunur. Vebsayt modern UI ilə hazırlanıb.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-stone-400 transition-colors">İstifadə Şərtləri</a>
+                <a href="#" class="hover:text-stone-400 transition-colors">Məxfilik Siyasəti</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Hissəsi -->
+    <script>
+        // Lucide İkonlarını başlatmaq
+        lucide.createIcons();
+
+        // Naviqasiya Paneli Skrol Effektləri
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('glassmorphism', 'py-4', 'shadow-xl', 'border-b', 'border-stone-800/40');
+                navbar.classList.remove('py-6');
+            } else {
+                navbar.classList.remove('glassmorphism', 'py-4', 'shadow-xl', 'border-b', 'border-stone-800/40');
+                navbar.classList.add('py-6');
+            }
+        });
+
+        // Mobil Menyu Keçidi
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.setAttribute('data-lucide', 'x');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons(); // Yenidən ikonları render etmək üçün
+        });
+
+        // Hero Şəkil Dəyişdirici Animasiya (Hər 5 saniyədən bir fərqli vəhşi heyvan)
+        const heroImages = [
+            {
+                url: "https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=600&q=80",
+                caption: "Serengeti, Tanzaniya"
+            },
+            {
+                url: "https://images.unsplash.com/photo-1507608869274-d3177c8bb4c7?auto=format&fit=crop&w=600&q=80",
+                caption: "Maasai Mara, Keniya"
+            },
+            {
+                url: "https://images.unsplash.com/photo-1581888227599-779811939961?auto=format&fit=crop&w=600&q=80",
+                caption: "Kruger Milli Parkı, CAR"
+            }
+        ];
+        let currentHeroImgIndex = 0;
+        const heroImgElement = document.getElementById('hero-interactive-img');
+        const heroImgCaption = document.getElementById('hero-img-caption');
+
+        setInterval(() => {
+            currentHeroImgIndex = (currentHeroImgIndex + 1) % heroImages.length;
+            if(heroImgElement) {
+                heroImgElement.style.opacity = 0;
+                setTimeout(() => {
+                    heroImgElement.src = heroImages[currentHeroImgIndex].url;
+                    heroImgCaption.innerText = heroImages[currentHeroImgIndex].caption;
+                    heroImgElement.style.opacity = 1;
+                }, 300);
+            }
+        }, 5000);
+
+
+        // Safari İnteraktiv Kalkulyatoru Funksionallığı
+        const basePrices = {
+            kenya: 250, // Bir gün üçün baza qiymət dollarla
+            tanzania: 280,
+            southafrica: 320
+        };
+
+        const lodgeMultipliers = {
+            camp: 0, // Heç bir əlavə ödəniş yoxdur
+            lodge: 350, // Nəfər başı əlavə sabit ödəniş
+            villa: 800 // Nəfər başı əlavə sabit ödəniş
+        };
+
+        const lodgeNamesAz = {
+            camp: "Rahat Tented Camp",
+            lodge: "Comfort Lodge 5★",
+            villa: "Ultra Luxury Villa"
+        };
+
+        function updateDaysAndCalculate() {
+            const range = document.getElementById('days-range');
+            document.getElementById('days-val').innerText = range.value + " Gün";
+            calculatePrice();
+        }
+
+        function updateTravelersAndCalculate() {
+            const range = document.getElementById('travelers-range');
+            document.getElementById('travelers-val').innerText = range.value + " Nəfər";
+            calculatePrice();
+        }
+
+        function quickSelectDestination(dest) {
+            const radioButtons = document.getElementsByName('destination');
+            for (let radio of radioButtons) {
+                if (radio.value === dest) {
+                    radio.checked = true;
+                    break;
+                }
+            }
+            calculatePrice();
+            // Skrol edib kalkulyatora aparmaq
+            document.getElementById('calculator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function calculatePrice() {
+            // Seçilmiş ölkə
+            const destinationRadios = document.getElementsByName('destination');
+            let selectedDest = 'kenya';
+            for (let radio of destinationRadios) {
+                if (radio.checked) {
+                    selectedDest = radio.value;
+                    break;
+                }
+            }
+
+            // Gün sayı
+            const days = parseInt(document.getElementById('days-range').value);
+
+            // Otel tipi
+            const lodgeRadios = document.getElementsByName('lodge');
+            let selectedLodge = 'camp';
+            for (let radio of lodgeRadios) {
+                if (radio.checked) {
+                    selectedLodge = radio.value;
+                    break;
+                }
+            }
+
+            // Səyahətçi sayı
+            const travelers = parseInt(document.getElementById('travelers-range').value);
+
+            // Hesablama düsturu
+            let pricePerPerson = basePrices[selectedDest] * days;
+            
+            // Qrup endirimi: Səyahətçi sayı artdıqca nəfər başı endirim
+            if (travelers > 1) {
+                pricePerPerson = pricePerPerson * (1 - (travelers * 0.025)); // Hər səyahətçiyə 2.5% endirim (Maks. 15%)
+            }
+
+            // Otel əlavəsi nəfər başı hesablanır
+            pricePerPerson += lodgeMultipliers[selectedLodge];
+
+            const totalPrice = Math.round(pricePerPerson * travelers);
+
+            // Qiymətin vizual yenilənməsi
+            document.getElementById('final-price').innerText = `$${totalPrice.toLocaleString()}`;
+            document.getElementById('calc-accommodation-summary').innerText = lodgeNamesAz[selectedLodge] + " yerləşməsi";
+        }
+
+        // Qalereya Filtri
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.gallery-btn');
+
+            // Aktiv düymə rəngini tənzimləmək
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-savanna-500', 'text-jungle-950');
+                btn.classList.add('bg-stone-900', 'text-stone-300');
+            });
+
+            event.currentTarget.classList.remove('bg-stone-900', 'text-stone-300');
+            event.currentTarget.classList.add('bg-savanna-500', 'text-jungle-950');
+
+            // Şəkilləri gizlətmək və ya göstərmək
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+        }
+
+        // Səyahətçi Rəyləri Slayderi (Məntiq)
+        let currentTestimonialIndex = 1;
+        const totalTestimonials = 2;
+
+        function showTestimonial(index) {
+            for (let i = 1; i <= totalTestimonials; i++) {
+                const card = document.getElementById(`testimonial-${i}`);
+                if (i === index) {
+                    card.classList.remove('opacity-0', 'scale-95', 'pointer-events-none');
+                    card.classList.add('opacity-100', 'scale-100', 'z-10');
+                } else {
+                    card.classList.remove('opacity-100', 'scale-100', 'z-10');
+                    card.classList.add('opacity-0', 'scale-95', 'pointer-events-none');
+                }
+            }
+        }
+
+        function nextTestimonial() {
+            currentTestimonialIndex = currentTestimonialIndex === totalTestimonials ? 1 : currentTestimonialIndex + 1;
+            showTestimonial(currentTestimonialIndex);
+        }
+
+        function prevTestimonial() {
+            currentTestimonialIndex = currentTestimonialIndex === 1 ? totalTestimonials : currentTestimonialIndex - 1;
+            showTestimonial(currentTestimonialIndex);
+        }
+
+        // Akordeon (FAQ) Açılıb-Yığılması
+        function toggleAccordion(id) {
+            const content = document.getElementById(`faq-content-${id}`);
+            const icon = document.getElementById(`faq-icon-${id}`);
+            const allContents = document.querySelectorAll('[id^="faq-content-"]');
+            const allIcons = document.querySelectorAll('[id^="faq-icon-"]');
+
+            // Digərlərini bağla
+            allContents.forEach((c, index) => {
+                if (index + 1 !== id) {
+                    c.classList.add('hidden');
+                    allIcons[index].style.transform = 'rotate(0deg)';
+                }
+            });
+
+            // Seçiləni aç və ya bağla
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Form Sifariş Göndərilməsi və Gözəl Modal Görünüşü
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            // Seçilən detalları modalda göstərmək üçün toplamaq
+            const destinationRadios = document.getElementsByName('destination');
+            let selectedDestText = 'Keniya (Maasai Mara)';
+            for (let radio of destinationRadios) {
+                if (radio.checked) {
+                    if (radio.value === 'tanzania') selectedDestText = 'Tanzaniya (Serengeti)';
+                    if (radio.value === 'southafrica') selectedDestText = 'Cənubi Afrika (Kruger)';
+                    break;
+                }
+            }
+
+            const days = document.getElementById('days-range').value;
+            const travelers = document.getElementById('travelers-range').value;
+            const price = document.getElementById('final-price').innerText;
+
+            document.getElementById('modal-summary-destination').innerText = selectedDestText;
+            document.getElementById('modal-summary-days').innerText = days + " Gün";
+            document.getElementById('modal-summary-travelers').innerText = travelers + " Nəfər";
+            document.getElementById('modal-summary-price').innerText = price;
+
+            // Modalı Aktivləşdirmək
+            const modal = document.getElementById('success-modal');
+            modal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden'); // Səhifə skrolunu dondurmaq üçün
+
+            // Formu sıfırlamaq
+            document.getElementById('safari-booking-form').reset();
+            calculatePrice();
+        }
+
+        function closeSuccessModal() {
+            const modal = document.getElementById('success-modal');
+            modal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function alertSubscriber() {
+            // Abunəlik üçün xüsusi sadə modal və ya şık bildiriş
+            const userEmail = event.currentTarget.previousElementSibling.value;
+            if(userEmail) {
+                alertNotification("Təşəkkürlər! E-poçtunuz uğurla bülletenimizə əlavə edildi.");
+                event.currentTarget.previousElementSibling.value = '';
+            } else {
+                alertNotification("Zəhmət olmasa düzgün e-poçt daxil edin.");
+            }
+        }
+
+        // Fərdiləşdirilmiş kiçik bildiriş funksiyası (Alert əvəzi)
+        function alertNotification(message) {
+            const notifyDiv = document.createElement('div');
+            notifyDiv.className = 'fixed bottom-5 right-5 z-[100] bg-stone-900 border border-savanna-500 text-white px-6 py-4 rounded-2xl shadow-2xl flex items-center space-x-3 transform translate-y-10 opacity-0 transition-all duration-300';
+            notifyDiv.innerHTML = `<i data-lucide="info" class="text-savanna-500 w-5 h-5"></i> <span class="text-sm font-semibold">${message}</span>`;
+            document.body.appendChild(notifyDiv);
+            lucide.createIcons();
+
+            setTimeout(() => {
+                notifyDiv.classList.remove('translate-y-10', 'opacity-0');
+            }, 100);
+
+            setTimeout(() => {
+                notifyDiv.classList.add('translate-y-10', 'opacity-0');
+                setTimeout(() => {
+                    notifyDiv.remove();
+                }, 300);
+            }, 4000);
+        }
+
+        // İlkin qiymət hesablamasının işə düşməsi
+        calculatePrice();
+    </script>
+</body>
+</html>
